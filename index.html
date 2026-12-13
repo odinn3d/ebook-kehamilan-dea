@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Book Edukasi: Ibu Sehat, Kehamilan Nyaman, Bayi Lahir Selamat</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #fff5f7;
+      color: #3f2e35;
+    }
+    .font-serif-title {
+      font-family: 'Lora', serif;
+    }
+    .divider-ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 2.2rem 0;
+    }
+    .divider-ornament::before,
+    .divider-ornament::after {
+      content: "";
+      height: 1px;
+      width: 60px;
+      background: #fbcfe8;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-pink-200 selection:text-pink-950">
+
+  <!-- Container Utama (Scroll Vertikal Bergaya Undangan Digital) -->
+  <div class="max-w-2xl mx-auto bg-white shadow-sm min-h-screen border-x border-pink-100">
+
+    <!-- ==================== COVER / SAMPUL E-BOOK ==================== -->
+    <header id="cover" class="relative bg-gradient-to-b from-pink-100 via-pink-50/70 to-white px-6 pt-12 pb-10 text-center border-b border-pink-100">
+      <div class="inline-block px-4 py-1.5 rounded-full bg-pink-200/80 text-pink-900 text-xs font-semibold tracking-wider uppercase mb-5">
+        E-Book Edukasi Kebidanan Prenatal
+      </div>
+
+      <h1 class="font-serif-title text-3xl sm:text-4xl font-bold text-rose-950 leading-tight max-w-lg mx-auto">
+        Ibu Sehat, Kehamilan Nyaman, Bayi Lahir Selamat
+      </h1>
+
+      <p class="text-rose-900/75 text-sm sm:text-base mt-3 max-w-md mx-auto leading-relaxed">
+        Panduan lengkap menjaga kesehatan fisik, nutrisi, mental, serta persiapan persalinan bagi ibu hamil dan keluarga.
+      </p>
+
+      <!-- Gambar Sampul (Ilustrasi Ibu & Hati Pink) -->
+      <div class="my-7 flex justify-center">
+        <div class="w-64 h-64 rounded-full bg-pink-100 flex items-center justify-center p-4 border-4 border-white shadow-sm">
+          <svg viewBox="0 0 240 240" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustrasi Sampul E-Book Kehamilan Pink">
+            <circle cx="120" cy="120" r="106" fill="#FCE7F3"/>
+            <circle cx="62" cy="68" r="12" fill="#F9A8D4" opacity="0.7"/>
+            <circle cx="182" cy="82" r="9" fill="#F472B6" opacity="0.5"/>
+            <path d="M160 54 C165 47, 174 47, 179 54 C184 47, 193 47, 198 54 C198 65, 179 76, 179 76 C179 76, 160 65, 160 54 Z" fill="#EC4899" opacity="0.8"/>
+            <!-- Rambut & Kepala -->
+            <path d="M97 70 C97 48, 136 48, 136 70 L141 114 C141 124, 93 124, 93 114 Z" fill="#4A2C35"/>
+            <circle cx="116" cy="75" r="17" fill="#FDE2D4"/>
+            <path d="M100 71 C105 58, 128 58, 133 71 C126 67, 108 67, 100 71 Z" fill="#3B2129"/>
+            <!-- Dress Pink -->
+            <path d="M95 97 C95 92, 137 92, 137 97 L155 196 L84 196 Z" fill="#EC4899"/>
+            <ellipse cx="133" cy="144" rx="27" ry="31" fill="#F472B6"/>
+            <!-- Tangan & Hati di Perut -->
+            <path d="M105 104 C101 126, 114 146, 134 146" stroke="#FDE2D4" stroke-width="9" stroke-linecap="round"/>
+            <circle cx="136" cy="146" r="5" fill="#FDE2D4"/>
+            <path d="M126 138 C129 134, 134 134, 137 138 C140 134, 145 134, 148 138 C148 144, 137 150, 137 150 C137 150, 126 144, 126 138 Z" fill="#FDF2F8"/>
+            <!-- Wajah -->
+            <circle cx="111" cy="75" r="1.8" fill="#4A2C35"/>
+            <circle cx="122" cy="75" r="1.8" fill="#4A2C35"/>
+            <path d="M113 80 Q116.5 84 120 80" stroke="#9D174D" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Identitas Penyusun -->
+      <div class="bg-pink-50/80 border border-pink-200/80 rounded-2xl px-5 py-3.5 max-w-sm mx-auto text-xs text-rose-900">
+        <p class="uppercase tracking-wider text-[10px] text-pink-600 font-semibold">Disusun Oleh</p>
+        <p class="font-bold text-rose-950 text-sm mt-0.5">[Dea Arini Putri]</p>
+        <p class="text-rose-800/80 mt-0.5">NIM: [12110523008] • S1 Kebidanan</p>
+      </div>
+    </header>
+
+    <!-- ==================== DAFTAR ISI ==================== -->
+    <nav aria-label="Daftar Isi" class="px-6 py-8 bg-pink-50/40 border-b border-pink-100">
+      <div class="text-center mb-5">
+        <span class="text-xs font-bold uppercase tracking-widest text-pink-600">Navigasi Cepat</span>
+        <h2 class="font-serif-title text-xl font-bold text-rose-950 mt-1">Daftar Isi E-Book</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm">
+        <a href="#bab-1" class="flex items-center gap-3 p-3 rounded-xl bg-white border border-pink-100 hover:border-pink-400">
+          <span class="w-7 h-7 rounded-lg bg-pink-500 text-white font-bold text-xs flex items-center justify-center shrink-0">01</span>
+          <span class="font-medium text-rose-950">Pengertian Kehamilan</span>
+        </a>
+        <a href="#bab-2" class="flex items-center gap-3 p-3 rounded-xl bg-white border border-pink-100 hover:border-pink-400">
+          <span class="w-7 h-7 rounded-lg bg-pink-500 text-white font-bold text-xs flex items-center justify-center shrink-0">02</span>
+          <span class="font-medium text-rose-950">Pentingnya Menjaga Kesehatan</span>
+        </a>
+        <a href="#bab-3" class="flex items-center gap-3 p-3 rounded-xl bg-white border border-pink-100 hover:border-pink-400">
+          <span class="w-7 h-7 rounded-lg bg-pink-500 text-white font-bold text-xs flex items-center justify-center shrink-0">03</span>
+          <span class="font-medium text-rose-950">Kebutuhan Gizi Ibu Hamil</span>
+        </a>
+        <a href="#bab-4" class="flex items-center gap-3 p-3 rounded-xl bg-white border border-pink-100 hover:border-pink-400">
+          <span class="w-7 h-7 rounded-lg bg-pink-500 text-white font-bold text-xs flex items-center justify-center shrink-0">04</span>
+          <span class="font-medium text-rose-950">Pemeriksaan Kehamilan (ANC)</span>
+        </a>
+        <a href="#bab-5" class="flex items-center gap-3 p-3 rounded-xl bg-white border border-rose-200 hover:border-rose-400">
+          <span class="w-7 h-7 rounded-lg bg-rose-600 text-white font-bold text-xs flex items-center justify-center shrink-0">05</span>
+          <span class="font-medium text-rose-900">Tanda Bahaya Kehamilan</span>
+        </a>
+        <a href="#bab-6" class="flex items-center gap-3 p-3 rounded-xl bg-white border border-pink-100 hover:border-pink-400">
+          <span class="w-7 h-7 rounded-lg bg-pink-500 text-white font-bold text-xs flex items-center justify-center shrink-0">06</span>
+          <span class="font-medium text-rose-950">Aktivitas Fisik & Istirahat</span>
+        </a>
+        <a href="#bab-7" class="flex items-center gap-3 p-3 rounded-xl bg-white border border-pink-100 hover:border-pink-400">
+          <span class="w-7 h-7 rounded-lg bg-pink-500 text-white font-bold text-xs flex items-center justify-center shrink-0">07</span>
+          <span class="font-medium text-rose-950">Kesehatan Mental Ibu Hamil</span>
+        </a>
+        <a href="#bab-8" class="flex items-center gap-3 p-3 rounded-xl bg-white border border-pink-100 hover:border-pink-400">
+          <span class="w-7 h-7 rounded-lg bg-pink-600 text-white font-bold text-xs flex items-center justify-center shrink-0">08</span>
+          <span class="font-medium text-rose-950">Hal yang Harus Dihindari</span>
+        </a>
+        <a href="#bab-9" class="flex items-center gap-3 p-3 rounded-xl bg-white border border-pink-100 hover:border-pink-400 sm:col-span-2">
+          <span class="w-7 h-7 rounded-lg bg-pink-700 text-white font-bold text-xs flex items-center justify-center shrink-0">09</span>
+          <span class="font-medium text-rose-950">Persiapan Menghadapi Persalinan</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- ==================== ISI MATERI (TIAP PENJELASAN ADA GAMBARNYA) ==================== -->
+    <main class="px-6 py-8 space-y-12">
+
+      <!-- BAB 1: PENGERTIAN KEHAMILAN -->
+      <section id="bab-1" class="scroll-mt-6">
+        <div class="flex items-center gap-2 text-pink-600 text-xs font-bold uppercase tracking-wider mb-1">
+          <span>Bagian 01</span>
+          <span>•</span>
+          <span>Dasar Kehamilan</span>
+        </div>
+        <h2 class="font-serif-title text-2xl font-bold text-rose-950 mb-4">Pengertian Kehamilan</h2>
+
+        <!-- Penjelasan 1 -->
+        <div class="space-y-3 text-sm sm:text-[15px] leading-relaxed text-slate-700 mb-5">
+          <p>
+            Kehamilan merupakan proses alami yang dimulai dari pembuahan sel telur oleh sperma, kemudian hasil pembuahan berkembang menjadi embrio dan janin di dalam rahim ibu <span class="text-pink-700 text-xs font-medium">(Kemenkes, 2024)</span>. Kehamilan normal berlangsung sekitar <strong>40 minggu atau 280 hari</strong>, dihitung sejak hari pertama haid terakhir.
+          </p>
+        </div>
+
+        <!-- Gambar 1: Proses & Durasi 40 Minggu -->
+        <figure class="bg-pink-50/80 border border-pink-200/70 rounded-2xl p-5 mb-5 text-center">
+          <svg viewBox="0 0 360 135" class="w-full max-w-md mx-auto h-32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustrasi Masa Kehamilan 40 Minggu">
+            <rect x="12" y="14" width="336" height="108" rx="18" fill="#FFFFFF" stroke="#F9A8D4" stroke-width="2"/>
+            <!-- Lingkaran 1: Pembuahan & Janin -->
+            <circle cx="72" cy="68" r="32" fill="#FCE7F3"/>
+            <path d="M72 48 C84 48, 92 57, 92 68 C92 79, 84 88, 72 88 C60 88, 52 79, 52 68 C52 57, 60 48, 72 48 Z" fill="#F472B6"/>
+            <circle cx="75" cy="66" r="9" fill="#FBCFE8"/>
+            <!-- Panah -->
+            <path d="M116 68 H144 M138 62 L145 68 L138 74" stroke="#EC4899" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Kartu Durasi -->
+            <rect x="156" y="28" width="180" height="80" rx="14" fill="#FDF2F8" stroke="#FBCFE8"/>
+            <text x="246" y="61" text-anchor="middle" fill="#BE185D" font-size="22" font-weight="bold" font-family="sans-serif">40 Minggu</text>
+            <text x="246" y="83" text-anchor="middle" fill="#9D174D" font-size="13" font-weight="600" font-family="sans-serif">± 280 Hari (Sejak HPHT)</text>
+          </svg>
+          <figcaption class="text-xs text-pink-800 mt-2.5 font-medium">
+            Perkembangan dari pembuahan hingga cukup bulan berlangsung sekitar 40 minggu (280 hari) • Kemenkes, 2024
+          </figcaption>
+        </figure>
+
+        <!-- Penjelasan 2 -->
+        <p class="text-sm sm:text-[15px] leading-relaxed text-slate-700">
+          Selama kehamilan, ibu mengalami perubahan <strong>fisik, hormonal, dan psikologis</strong>. Oleh karena itu, ibu perlu menjaga kesehatan diri dan janin melalui pola hidup sehat, pemenuhan kebutuhan gizi, serta pemeriksaan kehamilan secara teratur.
+        </p>
+      </section>
+
+      <div class="divider-ornament"><span class="text-pink-400 text-xs">♥</span></div>
+
+      <!-- BAB 2: PENTINGNYA MENJAGA KESEHATAN -->
+      <section id="bab-2" class="scroll-mt-6">
+        <div class="flex items-center gap-2 text-pink-600 text-xs font-bold uppercase tracking-wider mb-1">
+          <span>Bagian 02</span>
+          <span>•</span>
+          <span>Urgensi Perawatan</span>
+        </div>
+        <h2 class="font-serif-title text-2xl font-bold text-rose-950 mb-3">Pentingnya Menjaga Kesehatan Selama Kehamilan</h2>
+
+        <p class="text-sm sm:text-[15px] leading-relaxed text-slate-700 mb-5">
+          Menjaga kesehatan selama kehamilan sangat penting karena kondisi kesehatan ibu berpengaruh terhadap pertumbuhan dan perkembangan janin. Perawatan kehamilan yang baik dapat membantu mendeteksi secara dini berbagai masalah kesehatan dan mencegah komplikasi <span class="text-pink-700 text-xs font-medium">(Kemenkes, 2026)</span>.
+        </p>
+
+        <!-- Gambar Bab 2: Ibu & Janin Sehat Terhubung -->
+        <figure class="bg-pink-50/80 border border-pink-200/70 rounded-2xl p-5 mb-5 text-center">
+          <svg viewBox="0 0 360 130" class="w-full max-w-md mx-auto h-32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustrasi Kesehatan Ibu Berpengaruh pada Janin">
+            <rect x="12" y="12" width="336" height="106" rx="18" fill="#FFFFFF" stroke="#F9A8D4" stroke-width="2"/>
+            <!-- Ikon Ibu -->
+            <circle cx="88" cy="48" r="14" fill="#FDE2D4"/>
+            <path d="M68 96 C68 74, 108 74, 108 96 Z" fill="#EC4899"/>
+            <text x="88" y="110" text-anchor="middle" fill="#9D174D" font-size="11" font-weight="bold" font-family="sans-serif">Ibu Sehat</text>
+            <!-- Garis Kasih Sayang -->
+            <path d="M122 65 Q180 42 238 65" stroke="#F472B6" stroke-width="2.5" stroke-dasharray="4 4"/>
+            <path d="M172 52 C175 48, 180 48, 183 52 C186 48, 191 48, 194 52 C194 58, 183 64, 183 64 C183 64, 172 58, 172 52 Z" fill="#EC4899"/>
+            <!-- Ikon Bayi / Janin -->
+            <circle cx="272" cy="62" r="22" fill="#FCE7F3" stroke="#F472B6" stroke-width="2"/>
+            <circle cx="272" cy="57" r="8" fill="#FDE2D4"/>
+            <path d="M261 74 C261 67, 283 67, 283 74 Z" fill="#F472B6"/>
+            <text x="272" y="110" text-anchor="middle" fill="#9D174D" font-size="11" font-weight="bold" font-family="sans-serif">Janin Tumbuh Optimal</text>
+          </svg>
+          <figcaption class="text-xs text-pink-800 mt-2.5 font-medium">
+            Kesehatan ibu menopang tumbuh kembang janin serta mencegah komplikasi sejak dini
+          </figcaption>
+        </figure>
+
+        <div class="bg-pink-50/50 rounded-2xl p-5 border border-pink-200/70">
+          <h3 class="font-bold text-rose-950 text-sm mb-3.5">Manfaat Menjaga Kesehatan Selama Kehamilan:</h3>
+          <ol class="space-y-2.5 text-sm text-slate-700">
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-pink-500 text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+              <span>Mendukung pertumbuhan dan perkembangan janin.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-pink-500 text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+              <span>Mencegah anemia dan kekurangan gizi.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-pink-500 text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+              <span>Mengurangi risiko komplikasi selama kehamilan.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-pink-500 text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">4</span>
+              <span>Menjaga kesehatan fisik dan mental ibu.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-pink-500 text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">5</span>
+              <span>Mempersiapkan ibu menghadapi persalinan.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-pink-500 text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">6</span>
+              <span>Meningkatkan peluang bayi lahir sehat.</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <div class="divider-ornament"><span class="text-pink-400 text-xs">♥</span></div>
+
+      <!-- BAB 3: KEBUTUHAN GIZI IBU HAMIL -->
+      <section id="bab-3" class="scroll-mt-6">
+        <div class="flex items-center gap-2 text-pink-600 text-xs font-bold uppercase tracking-wider mb-1">
+          <span>Bagian 03</span>
+          <span>•</span>
+          <span>Nutrisi Seimbang</span>
+        </div>
+        <h2 class="font-serif-title text-2xl font-bold text-rose-950 mb-3">Kebutuhan Gizi Ibu Hamil</h2>
+
+        <p class="text-sm sm:text-[15px] leading-relaxed text-slate-700 mb-5">
+          Ibu hamil membutuhkan asupan makanan bergizi seimbang untuk memenuhi kebutuhan nutrisi dirinya dan mendukung pertumbuhan janin. Makanan yang dikonsumsi harus beragam, bergizi, dan sesuai kebutuhan selama kehamilan <span class="text-pink-700 text-xs font-medium">(Kemenkes, 2020)</span>.
+        </p>
+
+        <!-- Gambar Bab 3: Piring Gizi Seimbang -->
+        <figure class="bg-pink-50/80 border border-pink-200/70 rounded-2xl p-5 mb-6 text-center">
+          <svg viewBox="0 0 360 140" class="w-full max-w-md mx-auto h-36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustrasi Piring Gizi Seimbang Ibu Hamil">
+            <rect x="12" y="12" width="336" height="116" rx="18" fill="#FFFFFF" stroke="#F9A8D4" stroke-width="2"/>
+            <!-- Piring -->
+            <circle cx="95" cy="70" r="44" fill="#FDF2F8" stroke="#EC4899" stroke-width="2.5"/>
+            <path d="M95 70 L95 32 A38 38 0 0 1 131 82 Z" fill="#FBCFE8"/>
+            <path d="M95 70 L131 82 A38 38 0 0 1 77 104 Z" fill="#F472B6"/>
+            <path d="M95 70 L77 104 A38 38 0 0 1 95 32 Z" fill="#F9A8D4"/>
+            <!-- Label Gizi -->
+            <text x="165" y="48" fill="#9D174D" font-size="13" font-weight="bold" font-family="sans-serif">5 Zat Gizi Utama:</text>
+            <text x="165" y="67" fill="#3F2E35" font-size="11.5" font-family="sans-serif">• Karbohidrat & Protein</text>
+            <text x="165" y="85" fill="#3F2E35" font-size="11.5" font-family="sans-serif">• Vitamin, Mineral & Kalsium</text>
+            <text x="165" y="103" fill="#3F2E35" font-size="11.5" font-family="sans-serif">• Zat Besi + Air Putih & TTD</text>
+          </svg>
+          <figcaption class="text-xs text-pink-800 mt-2.5 font-medium">
+            Makanan beragam & bergizi seimbang membantu memenuhi kebutuhan ibu dan janin • Kemenkes, 2020
+          </figcaption>
+        </figure>
+
+        <!-- 5 Zat Gizi -->
+        <div class="space-y-3">
+          <div class="p-4 rounded-xl border border-pink-100 bg-white">
+            <div class="flex items-center justify-between mb-1">
+              <h3 class="font-bold text-rose-950 text-sm">a. Karbohidrat</h3>
+              <span class="text-[11px] bg-pink-100 text-pink-800 px-2.5 py-0.5 rounded-full font-medium">Sumber Energi</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-700">Berfungsi sebagai sumber energi bagi ibu dan janin.</p>
+            <p class="text-xs text-slate-500 mt-1.5"><strong>Contoh:</strong> nasi, jagung, kentang, ubi, dan roti.</p>
+          </div>
+
+          <div class="p-4 rounded-xl border border-pink-100 bg-white">
+            <div class="flex items-center justify-between mb-1">
+              <h3 class="font-bold text-rose-950 text-sm">b. Protein</h3>
+              <span class="text-[11px] bg-pink-100 text-pink-800 px-2.5 py-0.5 rounded-full font-medium">Pembentuk Jaringan</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-700">Berfungsi membantu pembentukan jaringan tubuh dan mendukung pertumbuhan janin.</p>
+            <p class="text-xs text-slate-500 mt-1.5"><strong>Contoh:</strong> telur, ikan, daging, ayam, tahu, dan tempe.</p>
+          </div>
+
+          <div class="p-4 rounded-xl border border-pink-100 bg-white">
+            <div class="flex items-center justify-between mb-1">
+              <h3 class="font-bold text-rose-950 text-sm">c. Vitamin dan Mineral</h3>
+              <span class="text-[11px] bg-pink-100 text-pink-800 px-2.5 py-0.5 rounded-full font-medium">Daya Tahan Tubuh</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-700">Berfungsi menjaga daya tahan tubuh dan mendukung perkembangan janin.</p>
+            <p class="text-xs text-slate-500 mt-1.5"><strong>Contoh:</strong> bayam, wortel, brokoli, jeruk, pisang, dan pepaya.</p>
+          </div>
+
+          <div class="p-4 rounded-xl border border-pink-100 bg-white">
+            <div class="flex items-center justify-between mb-1">
+              <h3 class="font-bold text-rose-950 text-sm">d. Kalsium</h3>
+              <span class="text-[11px] bg-pink-100 text-pink-800 px-2.5 py-0.5 rounded-full font-medium">Tulang & Gigi</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-700">Berperan dalam pembentukan tulang dan gigi janin serta menjaga kesehatan tulang ibu.</p>
+            <p class="text-xs text-slate-500 mt-1.5"><strong>Contoh:</strong> susu, keju, yoghurt, ikan teri, dan sayuran hijau.</p>
+          </div>
+
+          <div class="p-4 rounded-xl border border-pink-100 bg-white">
+            <div class="flex items-center justify-between mb-1">
+              <h3 class="font-bold text-rose-950 text-sm">e. Zat Besi</h3>
+              <span class="text-[11px] bg-pink-100 text-pink-800 px-2.5 py-0.5 rounded-full font-medium">Cegah Anemia</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-700">Berperan dalam pembentukan hemoglobin untuk mencegah anemia pada ibu hamil.</p>
+            <p class="text-xs text-slate-500 mt-1.5"><strong>Contoh:</strong> daging merah, ikan, telur, dan sayuran hijau.</p>
+          </div>
+        </div>
+
+        <!-- Tips Memenuhi Gizi -->
+        <div class="mt-5 bg-pink-50 border border-pink-200/80 rounded-2xl p-5">
+          <h3 class="font-bold text-rose-950 text-sm mb-2.5">Tips Memenuhi Kebutuhan Gizi:</h3>
+          <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
+            <li class="flex items-start gap-2"><span class="text-pink-600 font-bold">✓</span><span>Mengonsumsi makanan dengan gizi seimbang.</span></li>
+            <li class="flex items-start gap-2"><span class="text-pink-600 font-bold">✓</span><span>Memperbanyak konsumsi sayur dan buah.</span></li>
+            <li class="flex items-start gap-2"><span class="text-pink-600 font-bold">✓</span><span>Mengonsumsi makanan sumber protein.</span></li>
+            <li class="flex items-start gap-2"><span class="text-pink-600 font-bold">✓</span><span>Minum air putih yang cukup.</span></li>
+            <li class="flex items-start gap-2"><span class="text-pink-600 font-bold">✓</span><span>Mengonsumsi tablet tambah darah sesuai anjuran tenaga kesehatan.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="divider-ornament"><span class="text-pink-400 text-xs">♥</span></div>
+
+      <!-- BAB 4: PEMERIKSAAN KEHAMILAN (ANC) -->
+      <section id="bab-4" class="scroll-mt-6">
+        <div class="flex items-center gap-2 text-pink-600 text-xs font-bold uppercase tracking-wider mb-1">
+          <span>Bagian 04</span>
+          <span>•</span>
+          <span>Kontrol Rutin</span>
+        </div>
+        <h2 class="font-serif-title text-2xl font-bold text-rose-950 mb-3">Pemeriksaan Kehamilan (Antenatal Care / ANC)</h2>
+
+        <p class="text-sm sm:text-[15px] leading-relaxed text-slate-700 mb-5">
+          Pemeriksaan kehamilan atau Antenatal Care (ANC) merupakan pemeriksaan kesehatan yang dilakukan selama masa kehamilan untuk memantau kondisi ibu dan perkembangan janin <span class="text-pink-700 text-xs font-medium">(Kemenkes, 2024)</span>.
+        </p>
+
+        <!-- Gambar Bab 4: Pemeriksaan ANC & USG -->
+        <figure class="bg-pink-50/80 border border-pink-200/70 rounded-2xl p-5 mb-5 text-center">
+          <svg viewBox="0 0 360 130" class="w-full max-w-md mx-auto h-32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustrasi Pemeriksaan ANC Minimal 6 Kali">
+            <rect x="12" y="12" width="336" height="106" rx="18" fill="#FFFFFF" stroke="#F9A8D4" stroke-width="2"/>
+            <!-- Monitor / Kartu ANC -->
+            <rect x="34" y="28" width="94" height="74" rx="12" fill="#FCE7F3" stroke="#EC4899" stroke-width="2"/>
+            <path d="M50 66 H66 L72 52 L80 78 L86 66 H112" stroke="#DB2777" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Teks Jadwal -->
+            <text x="148" y="47" fill="#9D174D" font-size="13" font-weight="bold" font-family="sans-serif">Minimal 6x Kunjungan ANC</text>
+            <text x="148" y="67" fill="#3F2E35" font-size="11.5" font-family="sans-serif">Trimester I (1x) • Trimester II (2x)</text>
+            <text x="148" y="85" fill="#3F2E35" font-size="11.5" font-family="sans-serif">Trimester III (3x) • ≥2x Dokter/USG</text>
+          </svg>
+          <figcaption class="text-xs text-pink-800 mt-2.5 font-medium">
+            Pemantauan rutin bersama tenaga kesehatan dan dokter/Sp.OG untuk menjaga kehamilan tetap terpantau
+          </figcaption>
+        </figure>
+
+        <!-- Jadwal Minimal 6 Kali -->
+        <div class="bg-gradient-to-br from-pink-500 to-rose-600 text-white rounded-2xl p-5 mb-5">
+          <h3 class="font-bold text-xs uppercase tracking-wider text-pink-100 mb-3">Standar Minimal 6 Kali Pemeriksaan</h3>
+          <div class="grid grid-cols-3 gap-2.5 text-center mb-3.5">
+            <div class="bg-white/15 rounded-xl p-3">
+              <div class="text-xs text-pink-100">Trimester I</div>
+              <div class="text-xl font-bold mt-0.5">1 Kali</div>
+            </div>
+            <div class="bg-white/15 rounded-xl p-3">
+              <div class="text-xs text-pink-100">Trimester II</div>
+              <div class="text-xl font-bold mt-0.5">2 Kali</div>
+            </div>
+            <div class="bg-white/15 rounded-xl p-3">
+              <div class="text-xs text-pink-100">Trimester III</div>
+              <div class="text-xl font-bold mt-0.5">3 Kali</div>
+            </div>
+          </div>
+          <p class="text-xs text-pink-50 leading-relaxed">
+            Dilakukan oleh tenaga kesehatan yang kompeten. <strong>Minimal dua kali</strong> pemeriksaan dilakukan oleh dokter atau dokter spesialis kebidanan dan kandungan, termasuk pemeriksaan <strong>USG</strong> sesuai ketentuan.
+          </p>
+        </div>
+
+        <!-- 9 Pemeriksaan ANC -->
+        <div class="bg-white border border-pink-100 rounded-2xl p-5 mb-4">
+          <h3 class="font-bold text-rose-950 text-sm mb-3">Pemeriksaan ANC Meliputi <span class="font-normal text-pink-700 text-xs">(Kemenkes, 2021)</span>:</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm text-slate-700">
+            <div class="p-2.5 rounded-lg bg-pink-50/60">1. Pengukuran berat badan dan tinggi badan.</div>
+            <div class="p-2.5 rounded-lg bg-pink-50/60">2. Pengukuran tekanan darah.</div>
+            <div class="p-2.5 rounded-lg bg-pink-50/60">3. Pengukuran lingkar lengan atas (LiLA).</div>
+            <div class="p-2.5 rounded-lg bg-pink-50/60">4. Pengukuran tinggi fundus uteri.</div>
+            <div class="p-2.5 rounded-lg bg-pink-50/60">5. Pemeriksaan denyut jantung dan posisi janin.</div>
+            <div class="p-2.5 rounded-lg bg-pink-50/60">6. Pemberian tablet tambah darah.</div>
+            <div class="p-2.5 rounded-lg bg-pink-50/60">7. Pemeriksaan laboratorium.</div>
+            <div class="p-2.5 rounded-lg bg-pink-50/60">8. Pemberian imunisasi sesuai status imunisasi.</div>
+            <div class="p-2.5 rounded-lg bg-pink-50/60 sm:col-span-2">9. Konseling dan penilaian kesehatan jiwa.</div>
+          </div>
+        </div>
+
+        <!-- Manfaat ANC -->
+        <div class="bg-pink-50/40 border border-pink-100 rounded-2xl p-4">
+          <h3 class="font-bold text-rose-950 text-sm mb-2">Manfaat Pemeriksaan Kehamilan:</h3>
+          <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700">
+            <li>• Mengetahui kondisi kesehatan ibu dan janin.</li>
+            <li>• Mendeteksi risiko komplikasi kehamilan.</li>
+            <li>• Memantau pertumbuhan janin.</li>
+            <li>• Mendapatkan informasi mengenai persiapan persalinan.</li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="divider-ornament"><span class="text-rose-400 text-xs">♥</span></div>
+
+      <!-- BAB 5: TANDA BAHAYA KEHAMILAN -->
+      <section id="bab-5" class="scroll-mt-6">
+        <div class="flex items-center gap-2 text-rose-600 text-xs font-bold uppercase tracking-wider mb-1">
+          <span>Bagian 05</span>
+          <span>•</span>
+          <span>Waspada Darurat</span>
+        </div>
+        <h2 class="font-serif-title text-2xl font-bold text-rose-950 mb-3">Tanda Bahaya Kehamilan</h2>
+
+        <p class="text-sm sm:text-[15px] leading-relaxed text-slate-700 mb-5">
+          Tanda bahaya kehamilan merupakan kondisi yang menunjukkan adanya kemungkinan gangguan atau komplikasi selama kehamilan. Ibu hamil dan keluarga perlu mengenali tanda bahaya agar dapat segera memperoleh pertolongan medis <span class="text-rose-700 text-xs font-medium">(Kemenkes, 2024)</span>.
+        </p>
+
+        <!-- Gambar Bab 5: Tanda Waspada & Faskes -->
+        <figure class="bg-rose-50/80 border border-rose-200 rounded-2xl p-5 mb-5 text-center">
+          <svg viewBox="0 0 360 125" class="w-full max-w-md mx-auto h-30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustrasi Tanda Bahaya Kehamilan Segera ke Faskes">
+            <rect x="12" y="10" width="336" height="105" rx="18" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="2"/>
+            <!-- Segitiga Peringatan -->
+            <polygon points="82,26 116,88 48,88" fill="#FFE4E6" stroke="#E11D48" stroke-width="2.5" stroke-linejoin="round"/>
+            <text x="82" y="77" text-anchor="middle" fill="#BE123C" font-size="24" font-weight="bold" font-family="sans-serif">!</text>
+            <!-- Ikon Rumah Sakit / Faskes -->
+            <rect x="235" y="30" width="64" height="58" rx="10" fill="#FFF1F2" stroke="#E11D48" stroke-width="2"/>
+            <path d="M267 44 V74 M252 59 H282" stroke="#E11D48" stroke-width="4" stroke-linecap="round"/>
+            <text x="176" y="64" text-anchor="middle" fill="#9F1239" font-size="12" font-weight="bold" font-family="sans-serif">Segera Periksa</text>
+            <text x="176" y="80" text-anchor="middle" fill="#BE123C" font-size="10.5" font-family="sans-serif">Jangan Menunda</text>
+          </svg>
+          <figcaption class="text-xs text-rose-800 mt-2 font-medium">
+            Kenali 10 tanda bahaya kehamilan (Kemenkes, 2020) dan segera ke fasilitas kesehatan bila muncul
+          </figcaption>
+        </figure>
+
+        <div class="space-y-2.5 mb-5">
+          <div class="p-3.5 rounded-xl bg-rose-50/70 border border-rose-200/80 text-sm">
+            <strong class="text-rose-900">1. Perdarahan dari jalan lahir:</strong> <span class="text-slate-700">dapat menunjukkan adanya gangguan pada kehamilan.</span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-rose-50/70 border border-rose-200/80 text-sm">
+            <strong class="text-rose-900">2. Sakit kepala hebat:</strong> <span class="text-slate-700">terutama jika disertai pandangan kabur, dapat menjadi tanda preeklamsia.</span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-rose-50/70 border border-rose-200/80 text-sm">
+            <strong class="text-rose-900">3. Pandangan kabur:</strong> <span class="text-slate-700">dapat berhubungan dengan peningkatan tekanan darah.</span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-rose-50/70 border border-rose-200/80 text-sm">
+            <strong class="text-rose-900">4. Bengkak pada wajah dan tangan:</strong> <span class="text-slate-700">terutama jika disertai sakit kepala atau tekanan darah tinggi.</span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-rose-50/70 border border-rose-200/80 text-sm">
+            <strong class="text-rose-900">5. Nyeri perut hebat:</strong> <span class="text-slate-700">dapat menunjukkan adanya gangguan pada kehamilan.</span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-rose-50/70 border border-rose-200/80 text-sm">
+            <strong class="text-rose-900">6. Demam tinggi:</strong> <span class="text-slate-700">dapat menjadi tanda infeksi.</span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-rose-50/70 border border-rose-200/80 text-sm">
+            <strong class="text-rose-900">7. Muntah terus-menerus:</strong> <span class="text-slate-700">dapat menyebabkan ibu mengalami kekurangan cairan dan gangguan nutrisi.</span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-rose-50/70 border border-rose-200/80 text-sm">
+            <strong class="text-rose-900">8. Air ketuban keluar sebelum waktunya:</strong> <span class="text-slate-700">membutuhkan pemeriksaan segera.</span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-rose-50/70 border border-rose-200/80 text-sm">
+            <strong class="text-rose-900">9. Gerakan janin berkurang atau tidak terasa:</strong> <span class="text-slate-700">perlu segera diperiksa oleh tenaga kesehatan.</span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-rose-50/70 border border-rose-200/80 text-sm">
+            <strong class="text-rose-900">10. Kejang:</strong> <span class="text-slate-700">merupakan kondisi kegawatdaruratan yang membutuhkan pertolongan segera.</span>
+          </div>
+        </div>
+
+        <div class="bg-rose-600 text-white rounded-2xl p-5 flex items-start gap-3.5">
+          <div class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center font-bold text-lg shrink-0">!</div>
+          <div class="text-xs sm:text-sm leading-relaxed">
+            <p class="font-bold uppercase tracking-wide mb-1">Penting</p>
+            <p class="text-rose-50">Apabila ibu mengalami salah satu tanda bahaya tersebut, segera datang ke fasilitas pelayanan kesehatan atau rumah sakit. <strong>Jangan menunda pemeriksaan.</strong></p>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider-ornament"><span class="text-pink-400 text-xs">♥</span></div>
+
+      <!-- BAB 6: AKTIVITAS FISIK DAN ISTIRAHAT -->
+      <section id="bab-6" class="scroll-mt-6">
+        <div class="flex items-center gap-2 text-pink-600 text-xs font-bold uppercase tracking-wider mb-1">
+          <span>Bagian 06</span>
+          <span>•</span>
+          <span>Kebugaran Ibu</span>
+        </div>
+        <h2 class="font-serif-title text-2xl font-bold text-rose-950 mb-3">Aktivitas Fisik dan Istirahat</h2>
+
+        <p class="text-sm sm:text-[15px] leading-relaxed text-slate-700 mb-5">
+          Ibu hamil tetap dianjurkan melakukan aktivitas fisik ringan hingga sedang selama tidak memiliki kondisi medis yang menjadi kontraindikasi. Aktivitas fisik dapat membantu menjaga kebugaran tubuh, meningkatkan sirkulasi darah, serta membantu mengontrol kenaikan berat badan selama kehamilan <span class="text-pink-700 text-xs font-medium">(WHO, 2016)</span>.
+        </p>
+
+        <!-- Gambar Bab 6: Gerak Ringan & Istirahat -->
+        <figure class="bg-pink-50/80 border border-pink-200/70 rounded-2xl p-5 mb-5 text-center">
+          <svg viewBox="0 0 360 125" class="w-full max-w-md mx-auto h-30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustrasi Aktivitas Fisik Ringan dan Istirahat Cukup">
+            <rect x="12" y="10" width="336" height="105" rx="18" fill="#FFFFFF" stroke="#F9A8D4" stroke-width="2"/>
+            <!-- Lingkaran Jalan / Senam -->
+            <circle cx="95" cy="62" r="32" fill="#FCE7F3"/>
+            <circle cx="95" cy="46" r="6" fill="#EC4899"/>
+            <path d="M95 53 V71 L84 84 M95 71 L106 84 M82 60 H108" stroke="#DB2777" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Bulan & Bantal Istirahat -->
+            <circle cx="265" cy="62" r="32" fill="#FDF2F8"/>
+            <path d="M273 45 A17 17 0 1 0 282 74 A13 13 0 1 1 273 45 Z" fill="#F472B6"/>
+            <text x="180" y="66" text-anchor="middle" fill="#9D174D" font-size="11.5" font-weight="bold" font-family="sans-serif">Aktif Ringan +</text>
+            <text x="180" y="81" text-anchor="middle" fill="#3F2E35" font-size="11" font-family="sans-serif">Istirahat Cukup</text>
+          </svg>
+          <figcaption class="text-xs text-pink-800 mt-2 font-medium">
+            Menjaga sirkulasi darah & kebugaran dengan gerak ringan yang seimbang dengan waktu istirahat
+          </figcaption>
+        </figure>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="bg-pink-50/70 border border-pink-200/70 rounded-2xl p-4">
+            <h3 class="font-bold text-rose-950 text-sm mb-2.5">Aktivitas yang Dapat Dilakukan:</h3>
+            <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
+              <li>• Jalan kaki santai.</li>
+              <li>• Senam hamil.</li>
+              <li>• Yoga prenatal dengan pendampingan yang tepat.</li>
+              <li>• Latihan pernapasan.</li>
+              <li>• Melakukan pekerjaan rumah tangga ringan.</li>
+            </ul>
+          </div>
+
+          <div class="bg-white border border-pink-100 rounded-2xl p-4 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-rose-950 text-sm mb-2">Istirahat yang Cukup:</h3>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                Selain aktivitas fisik, ibu hamil juga perlu mendapatkan <strong>istirahat yang cukup</strong>. Ibu dianjurkan menghindari aktivitas berlebihan dan memberikan waktu bagi tubuh untuk beristirahat.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-pink-100 text-xs text-pink-700 font-medium">
+              Hindari kelelahan berlebih sepanjang hari.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider-ornament"><span class="text-pink-400 text-xs">♥</span></div>
+
+      <!-- BAB 7: MENJAGA KESEHATAN MENTAL IBU HAMIL -->
+      <section id="bab-7" class="scroll-mt-6">
+        <div class="flex items-center gap-2 text-pink-600 text-xs font-bold uppercase tracking-wider mb-1">
+          <span>Bagian 07</span>
+          <span>•</span>
+          <span>Kesejahteraan Emosional</span>
+        </div>
+        <h2 class="font-serif-title text-2xl font-bold text-rose-950 mb-3">Menjaga Kesehatan Mental Ibu Hamil</h2>
+
+        <p class="text-sm sm:text-[15px] leading-relaxed text-slate-700 mb-5">
+          Selain kesehatan fisik, kesehatan mental juga perlu diperhatikan selama kehamilan. Perubahan hormon, perubahan bentuk tubuh, kekhawatiran terhadap kondisi janin, dan persiapan persalinan dapat memengaruhi kondisi emosional ibu <span class="text-pink-700 text-xs font-medium">(Kemenkes, 2021)</span>.
+        </p>
+
+        <!-- Gambar Bab 7: Dukungan Emosional & Ketenangan -->
+        <figure class="bg-pink-50/80 border border-pink-200/70 rounded-2xl p-5 mb-5 text-center">
+          <svg viewBox="0 0 360 125" class="w-full max-w-md mx-auto h-30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustrasi Dukungan Mental dan Keluarga">
+            <rect x="12" y="10" width="336" height="105" rx="18" fill="#FFFFFF" stroke="#F9A8D4" stroke-width="2"/>
+            <circle cx="105" cy="62" r="30" fill="#FCE7F3"/>
+            <path d="M90 56 C94 50, 102 50, 105 56 C108 50, 116 50, 120 56 C120 66, 105 75, 105 75 C105 75, 90 66, 90 56 Z" fill="#EC4899"/>
+            <text x="218" y="55" text-anchor="middle" fill="#9D174D" font-size="12.5" font-weight="bold" font-family="sans-serif">Emosi Tenang & Terjaga</text>
+            <text x="218" y="74" text-anchor="middle" fill="#3F2E35" font-size="11" font-family="sans-serif">Dukungan suami & keluarga beri rasa aman</text>
+          </svg>
+          <figcaption class="text-xs text-pink-800 mt-2 font-medium">
+            Berbagi cerita, relaksasi, dan dukungan keluarga membantu menjaga kestabilan emosi ibu
+          </figcaption>
+        </figure>
+
+        <div class="bg-white border border-pink-100 rounded-2xl p-5 mb-4">
+          <h3 class="font-bold text-rose-950 text-sm mb-3">Cara Menjaga Kesehatan Mental Selama Kehamilan:</h3>
+          <ol class="space-y-2.5 text-xs sm:text-sm text-slate-700">
+            <li class="flex items-start gap-2.5"><span class="font-bold text-pink-600">1.</span><span>Berpikir positif dan berusaha mengelola stres.</span></li>
+            <li class="flex items-start gap-2.5"><span class="font-bold text-pink-600">2.</span><span>Berbagi cerita dengan suami atau keluarga.</span></li>
+            <li class="flex items-start gap-2.5"><span class="font-bold text-pink-600">3.</span><span>Melakukan aktivitas yang menyenangkan.</span></li>
+            <li class="flex items-start gap-2.5"><span class="font-bold text-pink-600">4.</span><span>Mengikuti kelas ibu hamil.</span></li>
+            <li class="flex items-start gap-2.5"><span class="font-bold text-pink-600">5.</span><span>Melakukan relaksasi dan latihan pernapasan.</span></li>
+            <li class="flex items-start gap-2.5"><span class="font-bold text-pink-600">6.</span><span>Meminta bantuan tenaga kesehatan apabila mengalami kecemasan atau kesedihan berkepanjangan.</span></li>
+          </ol>
+        </div>
+
+        <blockquote class="bg-pink-50 border-l-4 border-pink-500 p-4 rounded-r-xl text-xs sm:text-sm text-rose-950">
+          Dukungan suami dan keluarga sangat penting untuk memberikan rasa aman dan nyaman kepada ibu selama kehamilan.
+        </blockquote>
+      </section>
+
+      <div class="divider-ornament"><span class="text-pink-400 text-xs">♥</span></div>
+
+      <!-- BAB 8: HAL-HAL YANG HARUS DIHINDARI -->
+      <section id="bab-8" class="scroll-mt-6">
+        <div class="flex items-center gap-2 text-pink-600 text-xs font-bold uppercase tracking-wider mb-1">
+          <span>Bagian 08</span>
+          <span>•</span>
+          <span>Pencegahan Risiko</span>
+        </div>
+        <h2 class="font-serif-title text-2xl font-bold text-rose-950 mb-3">Hal-Hal yang Harus Dihindari Selama Kehamilan</h2>
+
+        <p class="text-sm sm:text-[15px] leading-relaxed text-slate-700 mb-4">
+          Untuk menjaga kesehatan ibu dan janin, terdapat beberapa hal yang perlu dihindari selama kehamilan, yaitu <span class="text-pink-700 text-xs font-medium">(Kemenkes, 2024)</span>:
+        </p>
+
+        <!-- Gambar Bab 8: Larangan / Hal yang Dihindari -->
+        <figure class="bg-pink-50/80 border border-pink-200/70 rounded-2xl p-5 mb-5 text-center">
+          <svg viewBox="0 0 360 120" class="w-full max-w-md mx-auto h-28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustrasi Menghindari Risiko Selama Kehamilan">
+            <rect x="12" y="10" width="336" height="100" rx="18" fill="#FFFFFF" stroke="#F9A8D4" stroke-width="2"/>
+            <circle cx="85" cy="60" r="28" fill="#FCE7F3" stroke="#EC4899" stroke-width="2.5"/>
+            <path d="M74 49 L96 71 M96 49 L74 71" stroke="#DB2777" stroke-width="3.5" stroke-linecap="round"/>
+            <text x="220" y="54" text-anchor="middle" fill="#9D174D" font-size="12.5" font-weight="bold" font-family="sans-serif">Hindari Paparan & Kebiasaan Berisiko</text>
+            <text x="220" y="73" text-anchor="middle" fill="#3F2E35" font-size="11" font-family="sans-serif">Asap rokok, alkohol, obat tanpa resep, dll.</text>
+          </svg>
+          <figcaption class="text-xs text-pink-800 mt-2 font-medium">
+            Menghindari kebiasaan berisiko membantu melindungi ibu dan janin dari gangguan kesehatan
+          </figcaption>
+        </figure>
+
+        <div class="bg-pink-50/60 border border-pink-200/80 rounded-2xl p-5 mb-4">
+          <ul class="space-y-2.5 text-xs sm:text-sm text-slate-800">
+            <li class="flex items-start gap-2.5"><span class="text-pink-600 font-bold">1.</span><span>Merokok dan terpapar asap rokok.</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-pink-600 font-bold">2.</span><span>Mengonsumsi minuman beralkohol.</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-pink-600 font-bold">3.</span><span>Mengonsumsi obat-obatan tanpa resep atau konsultasi tenaga kesehatan.</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-pink-600 font-bold">4.</span><span>Mengonsumsi makanan mentah atau kurang matang.</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-pink-600 font-bold">5.</span><span>Mengonsumsi kafein secara berlebihan.</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-pink-600 font-bold">6.</span><span>Melakukan aktivitas yang berisiko menyebabkan cedera.</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-pink-600 font-bold">7.</span><span>Melakukan diet ketat tanpa pengawasan tenaga kesehatan.</span></li>
+          </ul>
+        </div>
+
+        <p class="text-xs sm:text-sm text-slate-700">
+          Menghindari kebiasaan tersebut dapat membantu mengurangi risiko gangguan kesehatan pada ibu dan janin.
+        </p>
+      </section>
+
+      <div class="divider-ornament"><span class="text-pink-400 text-xs">♥</span></div>
+
+      <!-- BAB 9: PERSIAPAN MENGHADAPI PERSALINAN -->
+      <section id="bab-9" class="scroll-mt-6">
+        <div class="flex items-center gap-2 text-pink-600 text-xs font-bold uppercase tracking-wider mb-1">
+          <span>Bagian 09</span>
+          <span>•</span>
+          <span>Menyambut Kelahiran</span>
+        </div>
+        <h2 class="font-serif-title text-2xl font-bold text-rose-950 mb-3">Persiapan Menghadapi Persalinan</h2>
+
+        <p class="text-sm sm:text-[15px] leading-relaxed text-slate-700 mb-5">
+          Persiapan persalinan perlu dilakukan sejak masa kehamilan agar ibu dan keluarga lebih siap menghadapi proses kelahiran.
+        </p>
+
+        <!-- Gambar Bab 9: Rencana & Perlengkapan Persalinan -->
+        <figure class="bg-pink-50/80 border border-pink-200/70 rounded-2xl p-5 mb-5 text-center">
+          <svg viewBox="0 0 360 125" class="w-full max-w-md mx-auto h-30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustrasi Persiapan Persalinan Ibu dan Keluarga">
+            <rect x="12" y="10" width="336" height="105" rx="18" fill="#FFFFFF" stroke="#F9A8D4" stroke-width="2"/>
+            <!-- Tas Persalinan Pink -->
+            <rect x="52" y="42" width="64" height="48" rx="11" fill="#EC4899"/>
+            <path d="M69 42 V33 C69 27, 99 27, 99 33 V42" stroke="#9D174D" stroke-width="4.5" stroke-linecap="round"/>
+            <rect x="64" y="55" width="40" height="20" rx="5" fill="#FCE7F3"/>
+            <path d="M84 59 V71 M78 65 H90" stroke="#DB2777" stroke-width="3" stroke-linecap="round"/>
+            <text x="232" y="56" text-anchor="middle" fill="#9D174D" font-size="12.5" font-weight="bold" font-family="sans-serif">8 Poin Persiapan Persalinan</text>
+            <text x="232" y="75" text-anchor="middle" fill="#3F2E35" font-size="11" font-family="sans-serif">Tempat, nakes, biaya, transportasi & keluarga</text>
+          </svg>
+          <figcaption class="text-xs text-pink-800 mt-2 font-medium">
+            Disiapkan bersama suami dan keluarga sejak masa kehamilan • Kemenkes, 2020
+          </figcaption>
+        </figure>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5 text-xs sm:text-sm">
+          <div class="p-3.5 rounded-xl bg-white border border-pink-100 flex items-start gap-2.5">
+            <span class="font-bold text-pink-600">1.</span>
+            <span>Menentukan tempat persalinan.</span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-white border border-pink-100 flex items-start gap-2.5">
+            <span class="font-bold text-pink-600">2.</span>
+            <span>Menentukan tenaga kesehatan yang akan membantu persalinan.</span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-white border border-pink-100 flex items-start gap-2.5">
+            <span class="font-bold text-pink-600">3.</span>
+            <span>Menyiapkan biaya persalinan dan jaminan kesehatan.</span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-white border border-pink-100 flex items-start gap-2.5">
+            <span class="font-bold text-pink-600">4.</span>
+            <span>Menentukan pendamping persalinan.</span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-white border border-pink-100 flex items-start gap-2.5">
+            <span class="font-bold text-pink-600">5.</span>
+            <span>Menyiapkan transportasi menuju fasilitas kesehatan.</span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-white border border-pink-100 flex items-start gap-2.5">
+            <span class="font-bold text-pink-600">6.</span>
+            <span>Menyiapkan calon pendonor darah apabila diperlukan.</span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-white border border-pink-100 flex items-start gap-2.5">
+            <span class="font-bold text-pink-600">7.</span>
+            <span>Menyiapkan perlengkapan ibu dan bayi.</span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-white border border-pink-100 flex items-start gap-2.5">
+            <span class="font-bold text-pink-600">8.</span>
+            <span>Mengetahui tanda-tanda awal persalinan dan tanda bahaya persalinan.</span>
+          </div>
+        </div>
+
+        <blockquote class="bg-pink-50 border-l-4 border-pink-500 p-4 rounded-r-xl text-xs sm:text-sm text-rose-950">
+          Persiapan persalinan sebaiknya melibatkan suami dan keluarga agar ibu mendapatkan dukungan selama proses persalinan.
+        </blockquote>
+      </section>
+
+      <div class="divider-ornament"><span class="text-pink-400 text-xs">♥</span></div>
+
+      <!-- ==================== DAFTAR PUSTAKA ==================== -->
+      <section id="pustaka" class="bg-pink-50/50 rounded-2xl p-5 border border-pink-200/70">
+        <h2 class="font-serif-title text-lg font-bold text-rose-950 mb-3">Sumber Referensi</h2>
+        <ul class="space-y-1.5 text-xs text-slate-700 leading-relaxed">
+          <li>• Kementerian Kesehatan Republik Indonesia (Kemenkes RI). (2020, 2021, 2024, 2026). <em>Pedoman Pelayanan Antenatal Terpadu & Buku KIA (Kesehatan Ibu dan Anak)</em>.</li>
+          <li>• World Health Organization (WHO). (2016). <em>WHO Recommendations on Antenatal Care for a Positive Pregnancy Experience</em>.</li>
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- ==================== FOOTER PENUTUP ==================== -->
+    <footer class="bg-pink-900 text-pink-100 text-center px-6 py-8 mt-6">
+      <p class="font-serif-title text-lg font-semibold text-white">Ibu Sehat, Kehamilan Nyaman, Bayi Lahir Selamat</p>
+      <p class="text-xs text-pink-200 mt-1.5">Media Edukasi Digital Kebidanan • Dapat diakses bebas oleh semua orang</p>
+      <div class="mt-5">
+        <a href="#cover" class="inline-block px-4 py-2 rounded-full bg-white/15 hover:bg-white/25 text-xs font-semibold text-white">
+          ↑ Kembali ke Sampul Atas
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Tombol Pintasan ke Atas / Daftar Isi -->
+  <a href="#cover" title="Ke Daftar Isi" class="fixed bottom-5 right-5 bg-pink-600 hover:bg-pink-700 text-white text-xs font-semibold px-4 py-2.5 rounded-full shadow-md">
+    Daftar Isi ↑
+  </a>
+
+</body>
+</html>
